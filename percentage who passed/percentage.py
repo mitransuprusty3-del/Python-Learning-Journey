@@ -6,4 +6,5 @@ passed = np.sum(marks >= 35)
 
 percentage = (passed / len(marks)) * 100
 
+
 print("Pass percentage:", percentage)
