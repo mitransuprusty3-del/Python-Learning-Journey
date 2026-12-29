@@ -8,3 +8,4 @@ matrix = np.array([
 result = np.linalg.inv(matrix)
 
 print("Inverse:\n", result)
+
