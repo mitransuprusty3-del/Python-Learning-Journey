@@ -5,4 +5,5 @@ y = np.array([15, 25, 35, 45, 55])
 
 result = np.corrcoef(x, y)
 
+
 print(result)
