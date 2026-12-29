@@ -5,4 +5,5 @@ b = np.array([4, 5, 6])
 
 result = np.concatenate((a, b))
 
+
 print(result)
