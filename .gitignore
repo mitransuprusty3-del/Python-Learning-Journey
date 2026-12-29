@@ -218,3 +218,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+smart examination/dummy.py
+*.py
+count vowels/count_vowels.py
+count vowels/count_vowels.py
