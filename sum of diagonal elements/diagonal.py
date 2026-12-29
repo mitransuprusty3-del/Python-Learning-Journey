@@ -6,6 +6,7 @@ matrix = np.array([
     [7, 8, 9]
 ])
 
+
 result = np.trace(matrix)
 
 print("Diagonal sum:", result)
