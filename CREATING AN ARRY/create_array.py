@@ -1,0 +1,7 @@
+import numpy as np
+
+arr = np.array([10, 20, 30, 40, 50])
+
+print("Array:", arr)
+print("Type:", type(arr))
+print("Dimension:", arr.ndim)
